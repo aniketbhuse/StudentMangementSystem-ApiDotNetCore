@@ -59,8 +59,6 @@ namespace StudentMangementSystem.Controllers
                 {
                     return NotFound($"Student with Id {id} not found.");
                 }
-                    
-
                 _context.Students.Remove(student);
                 await _context.SaveChangesAsync();
 

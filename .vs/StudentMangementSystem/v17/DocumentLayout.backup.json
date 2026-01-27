@@ -3,24 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\Aniket\\source\\repos\\StudentMangementSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1A2577F2-B466-4977-8F60-00CD3355B459}|StudentMangementSystem\\StudentMangementSystem.csproj|c:\\users\\aniket\\source\\repos\\studentmangementsystem\\studentmangementsystem\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1A2577F2-B466-4977-8F60-00CD3355B459}|StudentMangementSystem\\StudentMangementSystem.csproj|solutionrelative:studentmangementsystem\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1A2577F2-B466-4977-8F60-00CD3355B459}|StudentMangementSystem\\StudentMangementSystem.csproj|c:\\users\\aniket\\source\\repos\\studentmangementsystem\\studentmangementsystem\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A2577F2-B466-4977-8F60-00CD3355B459}|StudentMangementSystem\\StudentMangementSystem.csproj|solutionrelative:studentmangementsystem\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1A2577F2-B466-4977-8F60-00CD3355B459}|StudentMangementSystem\\StudentMangementSystem.csproj|c:\\users\\aniket\\source\\repos\\studentmangementsystem\\studentmangementsystem\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1A2577F2-B466-4977-8F60-00CD3355B459}|StudentMangementSystem\\StudentMangementSystem.csproj|solutionrelative:studentmangementsystem\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1A2577F2-B466-4977-8F60-00CD3355B459}|StudentMangementSystem\\StudentMangementSystem.csproj|c:\\users\\aniket\\source\\repos\\studentmangementsystem\\studentmangementsystem\\controllers\\citycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A2577F2-B466-4977-8F60-00CD3355B459}|StudentMangementSystem\\StudentMangementSystem.csproj|solutionrelative:studentmangementsystem\\controllers\\citycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1A2577F2-B466-4977-8F60-00CD3355B459}|StudentMangementSystem\\StudentMangementSystem.csproj|c:\\users\\aniket\\source\\repos\\studentmangementsystem\\studentmangementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1A2577F2-B466-4977-8F60-00CD3355B459}|StudentMangementSystem\\StudentMangementSystem.csproj|solutionrelative:studentmangementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1A2577F2-B466-4977-8F60-00CD3355B459}|StudentMangementSystem\\StudentMangementSystem.csproj|c:\\users\\aniket\\source\\repos\\studentmangementsystem\\studentmangementsystem\\models\\citymaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A2577F2-B466-4977-8F60-00CD3355B459}|StudentMangementSystem\\StudentMangementSystem.csproj|solutionrelative:studentmangementsystem\\models\\citymaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1A2577F2-B466-4977-8F60-00CD3355B459}|StudentMangementSystem\\StudentMangementSystem.csproj|c:\\users\\aniket\\source\\repos\\studentmangementsystem\\studentmangementsystem\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1A2577F2-B466-4977-8F60-00CD3355B459}|StudentMangementSystem\\StudentMangementSystem.csproj|solutionrelative:studentmangementsystem\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1A2577F2-B466-4977-8F60-00CD3355B459}|StudentMangementSystem\\StudentMangementSystem.csproj|c:\\users\\aniket\\source\\repos\\studentmangementsystem\\studentmangementsystem\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1A2577F2-B466-4977-8F60-00CD3355B459}|StudentMangementSystem\\StudentMangementSystem.csproj|solutionrelative:studentmangementsystem\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 227,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -38,28 +34,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "LoginViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\Aniket\\source\\repos\\StudentMangementSystem\\StudentMangementSystem\\ViewModels\\LoginViewModel.cs",
-              "RelativeDocumentMoniker": "StudentMangementSystem\\ViewModels\\LoginViewModel.cs",
-              "ToolTip": "C:\\Users\\Aniket\\source\\repos\\StudentMangementSystem\\StudentMangementSystem\\ViewModels\\LoginViewModel.cs",
-              "RelativeToolTip": "StudentMangementSystem\\ViewModels\\LoginViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T10:40:52.853Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Aniket\\source\\repos\\StudentMangementSystem\\StudentMangementSystem\\Program.cs",
-              "RelativeDocumentMoniker": "StudentMangementSystem\\Program.cs",
-              "ToolTip": "C:\\Users\\Aniket\\source\\repos\\StudentMangementSystem\\StudentMangementSystem\\Program.cs",
-              "RelativeToolTip": "StudentMangementSystem\\Program.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB8AAAALAAAAAAAAAA==",
+              "Title": "CityMaster.cs",
+              "DocumentMoniker": "C:\\Users\\Aniket\\source\\repos\\StudentMangementSystem\\StudentMangementSystem\\Models\\CityMaster.cs",
+              "RelativeDocumentMoniker": "StudentMangementSystem\\Models\\CityMaster.cs",
+              "ToolTip": "C:\\Users\\Aniket\\source\\repos\\StudentMangementSystem\\StudentMangementSystem\\Models\\CityMaster.cs",
+              "RelativeToolTip": "StudentMangementSystem\\Models\\CityMaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T10:18:55.281Z",
+              "WhenOpened": "2026-01-27T07:26:52.615Z",
               "EditorCaption": ""
             },
             {
@@ -70,35 +53,35 @@
               "RelativeDocumentMoniker": "StudentMangementSystem\\Models\\Student.cs",
               "ToolTip": "C:\\Users\\Aniket\\source\\repos\\StudentMangementSystem\\StudentMangementSystem\\Models\\Student.cs",
               "RelativeToolTip": "StudentMangementSystem\\Models\\Student.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T09:38:53.389Z",
+              "WhenOpened": "2026-01-27T07:18:51.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\Aniket\\source\\repos\\StudentMangementSystem\\StudentMangementSystem\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "StudentMangementSystem\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\Aniket\\source\\repos\\StudentMangementSystem\\StudentMangementSystem\\Controllers\\StudentController.cs*",
+              "RelativeToolTip": "StudentMangementSystem\\Controllers\\StudentController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T07:18:12.112Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "LoginController.cs",
-              "DocumentMoniker": "C:\\Users\\Aniket\\source\\repos\\StudentMangementSystem\\StudentMangementSystem\\Controllers\\LoginController.cs",
-              "RelativeDocumentMoniker": "StudentMangementSystem\\Controllers\\LoginController.cs",
-              "ToolTip": "C:\\Users\\Aniket\\source\\repos\\StudentMangementSystem\\StudentMangementSystem\\Controllers\\LoginController.cs",
-              "RelativeToolTip": "StudentMangementSystem\\Controllers\\LoginController.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBIAAAAJAAAAAAAAAA==",
+              "Title": "CityController.cs",
+              "DocumentMoniker": "C:\\Users\\Aniket\\source\\repos\\StudentMangementSystem\\StudentMangementSystem\\Controllers\\CityController.cs",
+              "RelativeDocumentMoniker": "StudentMangementSystem\\Controllers\\CityController.cs",
+              "ToolTip": "C:\\Users\\Aniket\\source\\repos\\StudentMangementSystem\\StudentMangementSystem\\Controllers\\CityController.cs",
+              "RelativeToolTip": "StudentMangementSystem\\Controllers\\CityController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwAkAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T09:44:29.846Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "StudentController.cs",
-              "DocumentMoniker": "C:\\Users\\Aniket\\source\\repos\\StudentMangementSystem\\StudentMangementSystem\\Controllers\\StudentController.cs",
-              "RelativeDocumentMoniker": "StudentMangementSystem\\Controllers\\StudentController.cs",
-              "ToolTip": "C:\\Users\\Aniket\\source\\repos\\StudentMangementSystem\\StudentMangementSystem\\Controllers\\StudentController.cs",
-              "RelativeToolTip": "StudentMangementSystem\\Controllers\\StudentController.cs",
-              "ViewState": "AgIAAC8AAAAAAAAAAAAgwBcAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-30T09:33:17.295Z",
+              "WhenOpened": "2026-01-27T07:06:05.997Z",
               "EditorCaption": ""
             }
           ]
