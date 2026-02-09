@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Http;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using StudentMangementSystem.Data;
 using StudentMangementSystem.Models;
@@ -7,6 +8,7 @@ namespace StudentMangementSystem.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize]
     public class CityController : ControllerBase
     {
         private readonly ApplicationDbContext _context;
@@ -49,15 +51,14 @@ namespace StudentMangementSystem.Controllers
                 }
                 else
                 {
-                    return BadRequest("City Alrady Exist"
+                    return BadRequest("City Alrady Exist");
                 }
-
             }
             catch (Exception ex)
             {
                 return BadRequest(new
                 {
-                    Message = "City Alrady Exist",
+                    Message = "City Already Exist",
                     Error = ex.Message
                 });
 

@@ -22,6 +22,7 @@ namespace StudentMangementSystem.Controllers
             var students = await _context.Students.ToListAsync();
             return Ok(students);
         }
+
         [HttpPost]
         public async Task<IActionResult> CreateStudent(Student student)
         {
@@ -48,6 +49,7 @@ namespace StudentMangementSystem.Controllers
             
         }
         
+
         [HttpDelete("{id}")]
         public async Task<IActionResult> DeleteStudent(int id)
         {

@@ -1,0 +1,21 @@
+﻿{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*",
+
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=DESKTOP-3AICL2B\\MSSQLSERVER02;Database=StudentDb;Trusted_Connection=True;TrustServerCertificate=True;MultipleActiveResultSets=True"
+
+  },
+
+  "JwtSettings": {
+    "Key": "ThisIsADevelopmentSecretKeyReplaceInProduction",
+    "Issuer": "StudentMangementSystem",
+    "Audience": "StudentMangementSystemClient",
+    "DurationMinutes": "60"
+  }
+}
